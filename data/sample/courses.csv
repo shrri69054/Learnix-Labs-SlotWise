@@ -1,0 +1,43 @@
+course,class,faculty,hours,type
+Data Structures,CSE-A,Dr. Ravi Kumar,4,theory
+Operating Systems,CSE-A,Prof. Meena Raj,4,theory
+DBMS,CSE-A,Dr. Suresh Babu,3,theory
+Computer Networks,CSE-A,Prof. Divya Nair,3,theory
+Discrete Mathematics,CSE-A,Dr. Kavitha S,3,theory
+DS Lab,CSE-A,Mr. Arun Prakash,2,lab
+DBMS Lab,CSE-A,Mr. Arun Prakash,2,lab
+Data Structures,CSE-B,Dr. Ravi Kumar,4,theory
+Operating Systems,CSE-B,Prof. Meena Raj,4,theory
+DBMS,CSE-B,Dr. Suresh Babu,3,theory
+Computer Networks,CSE-B,Prof. Divya Nair,3,theory
+Discrete Mathematics,CSE-B,Dr. Kavitha S,3,theory
+DS Lab,CSE-B,Mr. Arun Prakash,2,lab
+DBMS Lab,CSE-B,Mr. Arun Prakash,2,lab
+Signals and Systems,ECE-A,Dr. Lakshmi Narayan,4,theory
+Analog Circuits,ECE-A,Prof. Karthik R,4,theory
+Digital Electronics,ECE-A,Dr. Priya Dharshini,3,theory
+Electromagnetic Fields,ECE-A,Prof. Vijay Anand,3,theory
+Engineering Mathematics,ECE-A,Dr. Kavitha S,3,theory
+Circuits Lab,ECE-A,Ms. Sangeetha M,2,lab
+Digital Electronics Lab,ECE-A,Ms. Sangeetha M,2,lab
+Signals and Systems,ECE-B,Dr. Lakshmi Narayan,4,theory
+Analog Circuits,ECE-B,Prof. Karthik R,4,theory
+Digital Electronics,ECE-B,Dr. Priya Dharshini,3,theory
+Electromagnetic Fields,ECE-B,Prof. Vijay Anand,3,theory
+Engineering Mathematics,ECE-B,Dr. Kavitha S,3,theory
+Circuits Lab,ECE-B,Ms. Sangeetha M,2,lab
+Digital Electronics Lab,ECE-B,Ms. Sangeetha M,2,lab
+Thermodynamics,MECH-A,Dr. Murugan P,4,theory
+Fluid Mechanics,MECH-A,Prof. Selvi K,4,theory
+Strength of Materials,MECH-A,Prof. Rajesh Kannan,3,theory
+Manufacturing Processes,MECH-A,Mr. Dinesh Kumar,3,theory
+Applied Mathematics,MECH-A,Dr. Balaji T,4,theory
+Thermal Lab,MECH-A,Mr. Gopal S,2,lab
+Workshop Practice,MECH-A,Mr. Gopal S,2,lab
+Thermodynamics,MECH-B,Dr. Murugan P,4,theory
+Fluid Mechanics,MECH-B,Prof. Selvi K,4,theory
+Strength of Materials,MECH-B,Prof. Rajesh Kannan,3,theory
+Manufacturing Processes,MECH-B,Mr. Dinesh Kumar,3,theory
+Applied Mathematics,MECH-B,Dr. Balaji T,4,theory
+Thermal Lab,MECH-B,Mr. Gopal S,2,lab
+Workshop Practice,MECH-B,Mr. Gopal S,2,lab
